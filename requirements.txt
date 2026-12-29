@@ -1,0 +1,67 @@
+# Core AI frameworks
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# Anthropic Claude integration
+langchain-anthropic
+anthropic
+
+# Agent development and memory
+langgraph-checkpoint
+langgraph-checkpoint-sqlite
+langgraph-supervisor
+langgraph-swarm
+
+# User interface
+streamlit
+
+# Environment variables
+python-dotenv
+
+# Data validation and structured output
+pydantic
+
+# API integration
+requests
+httpx
+
+# Monitoring, tracing and debugging
+langsmith
+
+# Data processing
+pandas
+numpy
+
+# Model Context Protocol (MCP)
+mcp
+langchain-mcp-adapters
+
+# Advanced autonomous agents
+deepagents
+
+# RAG and vector databases
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+
+# Local LLM integration
+langchain-ollama
+
+# Document processing
+pypdf
+python-docx
+beautifulsoup4
+
+# Backend REST API
+fastapi
+uvicorn
+
+# Testing and code quality
+pytest
+pytest-asyncio
+ruff
+streamlit-js-eval
